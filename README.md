@@ -6,7 +6,7 @@ Tujuan latihan ini adalah memperkuat pemahaman tentang relasi antarkelas, enkaps
 
 ---
 
-## 📂 Struktur File
+## Struktur File
 
 ```plaintext
 Tugas-PBO-Banking/
@@ -18,7 +18,7 @@ Tugas-PBO-Banking/
 
 ---
 
-## 🏗️ Desain dan Relasi Kelas
+## Desain dan Relasi Kelas
 
 Arsitektur program menerapkan konsep **Composition** dan **Association**:
 
@@ -38,12 +38,12 @@ Bank  ──(1..*)──▶  Customer  ──(0..*)──▶  Account
 
 ---
 
-## 🛠️ Prasyarat
+## Prasyarat
 
 - Java Development Kit (JDK) 8 atau lebih baru
 - Text editor atau IDE (IntelliJ IDEA, VS Code, Eclipse, dll.)
 
-## ▶️ Cara Menjalankan
+## Cara Menjalankan
 
 1. Simpan keempat file (`Account.java`, `Customer.java`, `Bank.java`, `BankDemo.java`) dalam satu folder, misalnya `Tugas-PBO-Banking`.
 
@@ -64,7 +64,7 @@ Bank  ──(1..*)──▶  Customer  ──(0..*)──▶  Account
 
 ---
 
-## 💡 Penjelasan Kode dan Konsep OOP
+## Penjelasan Kode dan Konsep OOP
 
 ### 1. `Account.java`
 Merepresentasikan rekening bank individu milik seorang nasabah.
@@ -109,7 +109,7 @@ Kelas pengujian (`main`) yang mensimulasikan skenario penggunaan sistem perbanka
 
 ---
 
-## 🚀 Hasil Eksekusi
+## Hasil Eksekusi
 
 Saat `BankDemo` dikompilasi dan dijalankan, terminal menampilkan output berikut:
 
@@ -117,7 +117,7 @@ Saat `BankDemo` dikompilasi dan dijalankan, terminal menampilkan output berikut:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 | | |
 |---|---|
